@@ -414,7 +414,7 @@ export default function Home() {
           </div>
           <div className="footer-links">
             <FooterLink
-              href="https://github.com/Robert-Garcia552"
+              href="https://github.com/robgarcia552"
               label="GitHub"
               icon={
                 <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor">
